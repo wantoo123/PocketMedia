@@ -1,0 +1,10 @@
+# Build output (release zips are produced by scripts/build.ps1)
+/build/
+
+# Runtime state, only created when the exe runs from this directory
+/data/
+/logs/
+/videos/
+
+# Frontend dependencies
+/web/node_modules/

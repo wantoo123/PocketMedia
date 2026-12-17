@@ -1,0 +1,7 @@
+{
+  "name": "PocketMedia",
+  "identifier": "com.pocketmedia.app",
+  "version": "0.1.0",
+  "out": "build",
+  "icon": "assets/icon.png"
+}

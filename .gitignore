@@ -1,0 +1,24 @@
+# Build output (release zips are produced by scripts/build.ps1)
+/server/build/
+
+# Runtime state next to the executable
+/server/data/
+/server/logs/
+/server/videos/
+
+# Dependencies
+/server/web/node_modules/
+
+# FFmpeg binaries are fetched with server/scripts/fetch-ffmpeg.ps1
+# or shipped inside the full release package.
+/server/third_party/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
